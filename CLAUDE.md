@@ -161,6 +161,36 @@ resume without re-reading everything:
     refresh) instead of an opaque network failure. This fix is
     independent of the token refresh above — it makes *any* backend
     error surface clearly to the UI from now on, not just this one.
+- **Settings page added** (`frontend/app/settings/page.tsx` +
+  `GET`/`POST /api/settings` in `backend/main.py`): set AWS region/
+  credentials, S3 bucket/index names, source URL, and `TEST_MODE` from the
+  browser. Writes straight to `.env` via a new `update_env_file()` helper
+  in `src/aws_config.py` (preserves comments/formatting, updates in place
+  or appends). Secret fields never round-trip back to the page — `GET`
+  only returns a SET/NOT SET boolean per credential — and leaving a secret
+  field blank on save keeps the existing value. Verified end-to-end:
+  round-tripped a real settings change and confirmed `.env`'s comments and
+  every other value were untouched. Takes effect on the *next* request,
+  no backend restart, since `load_env()` already re-reads `.env` fresh on
+  every call (no caching) — this also means an earlier status note here
+  claiming a restart was needed for `.env` changes was wrong; fixed.
+- **Pushed to GitHub**: `https://github.com/paresh-p-crest/betm-document-intelligence`
+  (branch `main`). `.env` and `.claude/settings.local.json` confirmed
+  excluded before pushing (scanned the rest of the tree for stray AWS
+  keys first — none found). **The repo is public** — `reference/BETM
+  Proposal for POC.docx.pdf` (the client's proposal) is now publicly
+  visible on GitHub; flagged to the user, not yet resolved either way
+  (make the repo private, or strip that file from history, are the two
+  options if it needs to come down).
+  `frontend/lib/api.ts`'s backend URL is now configurable via
+  `NEXT_PUBLIC_API_BASE_URL` (was hardcoded to `localhost:8000`, which
+  would've silently broken the moment frontend/backend are hosted
+  separately) — see `.env.example` and `docs/8_RUN_GUIDE.md`'s new
+  "Deploying to a free host" section (Vercel for frontend, Render/Railway
+  for backend; Replit specifically not recommended for the backend —
+  `backend/pipeline.py`'s in-memory run-tracking + local
+  `pipeline_status.json` file don't survive an ephemeral/recycled
+  instance, which free serverless-style hosts are more likely to do).
 - Known issues / blockers: none blocking the demo beyond the expired
   token above. Things worth remembering:
   - Retrieval is plain top-5 vector search, no re-ranking/hybrid search —

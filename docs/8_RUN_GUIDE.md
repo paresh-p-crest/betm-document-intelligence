@@ -24,7 +24,7 @@ cd frontend
 npm run dev
 ```
 
-Open `http://localhost:3000`. Two pages:
+Open `http://localhost:3000`. Three pages:
 - **Pipeline** (`/`) — an editable list of source URLs (pre-filled with the
   PECO documents page), an **Add URL** button, and a **Run Pipeline**
   button. Below it, a live progress tracker shows all 10 stages (scrape →
@@ -32,14 +32,24 @@ Open `http://localhost:3000`. Two pages:
   transcribe → chunk → setup index → embed) as they go from pending → running
   → done, polling the backend every 2 seconds.
 - **Chat** (`/chat`) — the actual chat: sample questions to click, an input
-  box, and every answer's **Sources** block shown distinctly underneath.
+  box, a **Compare Documents** control (defaults to the RFP Rules vs.
+  Addendum example), and every answer's **Sources** block shown distinctly
+  underneath. History persists across navigation and page refresh
+  (`localStorage`).
+- **Settings** (`/settings`) — set AWS region/credentials, S3 bucket/index
+  names, the source URL, and `TEST_MODE` from the browser instead of
+  hand-editing `.env`. Reads and writes the backend's `.env` file directly;
+  secret fields (access key, secret key, session token) never round-trip
+  back to the page — only a SET/NOT SET badge — and leaving one blank keeps
+  its current value. Takes effect on your very next request, no backend
+  restart needed.
 
-**TEST_MODE** (`.env`: `TEST_MODE=true`, the default) caps a fresh "Run
-Pipeline" click to ~5 hand-picked documents (one PDF, one DOCX, one ZIP,
-plus 2 more) and skips the slow webcast audio entirely, so a full run
-finishes in about a minute instead of 20+. Set `TEST_MODE=false` in `.env`
-for a real full-corpus run. A badge on the Pipeline page always shows which
-mode is active.
+**TEST_MODE** (`.env`: `TEST_MODE=true`, the default; also toggleable on the
+Settings page) caps a fresh "Run Pipeline" click to ~5 hand-picked documents
+(one PDF, one DOCX, one ZIP, plus 2 more) and skips the slow webcast audio
+entirely, so a full run finishes in about a minute instead of 20+. Set it to
+`false` for a real full-corpus run. A badge on the Pipeline page always
+shows which mode is active.
 
 The plain Streamlit app (below, Option B) still works unmodified as a
 fallback — nothing about it changed.
@@ -184,3 +194,51 @@ the relevant `data/*.json` file directly; they're plain, readable JSON.
 Re-run steps 1-2 (scrape, upload) — new/changed files get picked up
 automatically. Then re-run 3 onward; already-processed files are skipped
 by hash/id, so only genuinely new content gets re-embedded.
+
+## Deploying to a free host
+
+The repo is on GitHub at
+`https://github.com/paresh-p-crest/betm-document-intelligence` — note it's
+currently **public**; `reference/` contains the client proposal document,
+worth making the repo private or removing that file from history if it
+shouldn't be publicly visible.
+
+**Frontend → Vercel.** Point Vercel at the repo, set the project root to
+`frontend/`, and it auto-detects Next.js — zero config otherwise. Add one
+environment variable in the Vercel dashboard:
+`NEXT_PUBLIC_API_BASE_URL=<your deployed backend URL>` (see
+`lib/api.ts`/`.env.example`).
+
+**Backend → Render (free web service tier).** Root directory the repo
+root, start command `uvicorn backend.main:app --host 0.0.0.0 --port $PORT`,
+build command `pip install -r requirements.txt`. Add all the `.env`
+variables as environment variables in Render's dashboard instead of a
+`.env` file (same names — `AWS_REGION`, `AWS_ACCESS_KEY_ID`, etc.). Railway
+is a similar, equally easy alternative if you'd rather use that.
+
+**Why not Replit for the backend:** two things about the current backend
+design don't survive a typical free-tier host cleanly, and Replit's
+combination of sleep-on-idle + limited persistent disk makes both worse
+than on Render/Railway:
+- `backend/pipeline.py` tracks whether a run is "in progress" with an
+  in-memory Python variable and writes progress to a local
+  `data/pipeline_status.json` file — fine on one long-lived process (what
+  we've been running locally), but breaks if the platform recycles the
+  process, scales to multiple instances, or has an ephemeral filesystem
+  (a request could land on an instance that doesn't have that day's
+  progress file or in-memory state).
+  - Fixes: none needed for a demo used by one person at a time on a
+    platform that doesn't sleep/recycle mid-run (Render/Railway's paid or
+    steadily-warm tiers are fine as-is). For real robustness, swap the
+    in-memory flag + local JSON file for something shared (e.g. a small
+    DynamoDB table or an S3 object) — not done here since it's out of
+    scope for the demo.
+- The `/api/settings` endpoint writes to a local `.env` file on disk —
+  works on a host with a persistent filesystem (Render/Railway do), but a
+  platform that resets its disk on every redeploy/restart (some serverless
+  hosts) would silently lose settings changes. Prefer the platform's own
+  environment-variable dashboard for anything that must survive restarts.
+
+None of this blocks demoing it — it just means "one steady backend
+instance, not true serverless/auto-scaling" is the right mental model for
+now.
