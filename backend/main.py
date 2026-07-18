@@ -28,9 +28,21 @@ from src.test_mode import is_test_mode
 
 app = FastAPI(title="BETM Document Intelligence API")
 
+# Comma-separated list of allowed frontend origins, e.g.
+# "https://betm-document-intelligence.vercel.app,http://localhost:3000" --
+# set ALLOWED_ORIGINS in Railway's Variables tab (or .env locally) to the
+# real deployed frontend URL(s). Defaults to the local dev origin only, so
+# nothing needs to change to keep running locally.
+_startup_config = load_env()
+_allowed_origins = [
+    origin.strip()
+    for origin in (_startup_config.get("ALLOWED_ORIGINS") or "http://localhost:3000").split(",")
+    if origin.strip()
+]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"],
+    allow_origins=_allowed_origins,
     allow_methods=["*"],
     allow_headers=["*"],
 )

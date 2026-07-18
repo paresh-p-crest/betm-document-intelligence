@@ -1,14 +1,27 @@
 """
-Shared AWS config loader. Every script that talks to AWS reads its config
-through here, straight from `.env` (never the ambient shell/OS environment
-or a `~/.aws` profile) — see CLAUDE.md's "config via env vars, never
-hardcoded" rule. Using `dotenv_values` instead of `load_dotenv` + `os.environ`
-means an already-set ambient variable (e.g. a stale AWS_SESSION_TOKEN from
-an unrelated AWS CLI/SSO session on the machine) can never silently shadow
-what's actually in `.env`.
+Shared config loader. Every script that talks to AWS (or needs any other
+project config) reads it through here.
+
+Primary source is a literal `.env` file (never the ambient shell/OS
+environment) — see CLAUDE.md's "config via env vars, never hardcoded" rule.
+Using `dotenv_values` instead of `load_dotenv` + `os.environ` means an
+already-set ambient variable (e.g. a stale AWS_SESSION_TOKEN from an
+unrelated AWS CLI/SSO session on the local machine) can never silently
+shadow what's actually in `.env`.
+
+Hosted platforms (Railway, Render, Vercel, ...) don't deploy a `.env` file
+at all -- `.env` is gitignored on purpose, since it holds real secrets. On
+those platforms config is set as real process environment variables via
+the platform's own dashboard, which is the deliberate, authoritative
+config mechanism there (not "accidental ambient leakage" the way a local
+shell variable would be). So: `.env` file wins when present (protects the
+local-dev guarantee above, unchanged); any key missing from the file falls
+back to the real environment. Locally, where `.env` has every key, that
+fallback path never triggers, so local behavior doesn't change.
 """
 from __future__ import annotations
 
+import os
 import sys
 from pathlib import Path
 
@@ -16,9 +29,31 @@ from dotenv import dotenv_values
 
 ENV_PATH = Path(__file__).resolve().parent.parent / ".env"
 
+# Every key any part of the app reads through load_env() -- kept in one
+# list so the environment-variable fallback (for hosted platforms with no
+# .env file) covers all of them, not just AWS credentials.
+CONFIG_KEYS = [
+    "SOURCE_DOCUMENTS_URL",
+    "TEST_MODE",
+    "ALLOWED_ORIGINS",
+    "AWS_REGION",
+    "AWS_ACCESS_KEY_ID",
+    "AWS_SECRET_ACCESS_KEY",
+    "AWS_SESSION_TOKEN",
+    "S3_RAW_BUCKET_NAME",
+    "S3_VECTORS_BUCKET_NAME",
+    "S3_VECTORS_INDEX_NAME",
+]
+
 
 def load_env() -> dict[str, str | None]:
-    return dotenv_values(ENV_PATH)
+    config = dict(dotenv_values(ENV_PATH))
+    for key in CONFIG_KEYS:
+        if not config.get(key):
+            env_value = os.environ.get(key)
+            if env_value:
+                config[key] = env_value
+    return config
 
 
 def update_env_file(updates: dict[str, str]) -> None:

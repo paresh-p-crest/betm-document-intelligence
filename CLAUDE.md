@@ -191,6 +191,27 @@ resume without re-reading everything:
   `backend/pipeline.py`'s in-memory run-tracking + local
   `pipeline_status.json` file don't survive an ephemeral/recycled
   instance, which free serverless-style hosts are more likely to do).
+- **Deployed to Railway (backend) + Vercel (frontend) — hit and fixed two
+  real config bugs, both root-caused by direct code inspection:**
+  1. CORS: `allow_origins` in `backend/main.py` was hardcoded to
+     `http://localhost:3000` — the deployed Vercel origin was never in the
+     allow-list, so the browser blocked every request from the live
+     frontend. Fixed: it now reads `ALLOWED_ORIGINS` (comma-separated)
+     through `load_env()`, defaulting to `http://localhost:3000` so local
+     dev needs no config change. **Railway needs
+     `ALLOWED_ORIGINS=<your vercel URL>` set in its Variables tab.**
+  2. Config loading: `src/aws_config.py`'s `load_env()` read **only** a
+     literal `.env` file — correct for local dev, but `.env` is gitignored
+     and never deployed, so on Railway (no `.env` file at all) every AWS
+     credential/bucket/index var was silently empty regardless of what was
+     set in Railway's Variables tab. Fixed: `load_env()` now falls back to
+     real `os.environ` for any key the file doesn't provide — `.env` still
+     wins when present (verified: local behavior and the original
+     anti-shadowing guarantee are both unchanged), so this only actually
+     activates on a host with no `.env` file. Verified both paths directly
+     (local default, and a simulated no-`.env` / env-vars-only run).
+  - Both fixes verified locally before pushing; Railway/Vercel still need
+    the actual env vars set (see `docs/8_RUN_GUIDE.md`) and a redeploy.
 - Known issues / blockers: none blocking the demo beyond the expired
   token above. Things worth remembering:
   - Retrieval is plain top-5 vector search, no re-ranking/hybrid search —
