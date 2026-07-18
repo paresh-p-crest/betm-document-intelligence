@@ -1,0 +1,206 @@
+{
+  "document_id": "doc_00045",
+  "filename": "P1 Inserts_New10.zip/P1-4 Uniform SMA Insert.docx",
+  "units": [
+    {
+      "unit_type": "paragraph",
+      "unit_value": "2",
+      "text": "Name of RFP Bidder"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "5",
+      "text": "UNIFORM SMA INSERT (#P1-4)"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "6",
+      "text": "(Fourth Item in Section 3 of the Part 1 Form)"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "9",
+      "text": "Please note! RFP Bidders must submit one (but ONLY one) of Insert #P1-4 and Insert #P1-5."
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "11",
+      "text": "Under Section 5.4(a)(1) of the Uniform SMA, the DS Supplier may, in its sole discretion, add the following subsection 5.4(a)(1) by indicating yes or no below."
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "13",
+      "text": "5.4(a)(1) For the purposes of such determination, the DS Supply provided for under this Agreement for the period following the Early Termination Date through the remainder of the term of this Agreement shall be deemed to be those quantity amounts that would have been delivered on an hourly basis, had this Agreement been in effect during the previous calendar year adjusted for such DS Load changes as may have occurred since the previous calendar year."
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "15",
+      "text": "Do you intend for subsection 5.4(a)(1) to be included as part of the Uniform SMA?"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "16",
+      "text": "Yes \t\t\t  No"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "19",
+      "text": "Do you elect to execute Appendix I intended for Regulated Entities under the International Swaps and Derivatives Association 2018 U.S. Resolution Stay Protocol:"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "20",
+      "text": "Yes \t\t\t  No"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "23",
+      "text": "The information that you provide below will be used to complete Exhibit 2 (Form of Notice) to the Uniform SMA. If any of the information requested below is unavailable, please enter N/A in the corresponding fields."
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "24",
+      "text": "All Notices:"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "26",
+      "text": "First Name \tLast Name"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "27",
+      "text": "Street Address"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "29",
+      "text": "City\tState\tZip Code"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "31",
+      "text": "Phone No.\t\tEmail Address"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "32",
+      "text": "DUNS\t\tFederal Tax I.D. Number"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "35",
+      "text": "Invoices:"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "37",
+      "text": "ATTN:"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "38",
+      "text": "First Name \tLast Name"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "40",
+      "text": "Phone No.\t\tEmail Address"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "43",
+      "text": "Schedule:"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "45",
+      "text": "ATTN:"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "46",
+      "text": "First Name \tLast Name"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "47",
+      "text": "Phone No.\t\tEmail Address"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "49",
+      "text": "Payments:"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "51",
+      "text": "ATTN:"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "52",
+      "text": "First Name \tLast Name"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "53",
+      "text": "Phone No.\t\tEmail Address"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "55",
+      "text": "Wire Transfer:"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "57",
+      "text": "Bank"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "58",
+      "text": "ABA\t\tACCT"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "63",
+      "text": "Credit and Collections:"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "64",
+      "text": "ATTN:"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "65",
+      "text": "First Name \tLast Name"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "66",
+      "text": "Phone No.\t\tEmail Address"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "70",
+      "text": "Additional Notices of an Event of Default to:"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "71",
+      "text": "ATTN:"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "72",
+      "text": "First Name \tLast Name"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "73",
+      "text": "Phone No.\t\tEmail Address"
+    }
+  ]
+}

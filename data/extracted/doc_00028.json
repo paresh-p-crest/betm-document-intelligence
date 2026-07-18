@@ -1,0 +1,371 @@
+{
+  "document_id": "doc_00028",
+  "filename": "PECO DSP VI March 2026 Webcast Audio_2-4-2026.m4a",
+  "units": [
+    {
+      "unit_type": "timestamp",
+      "unit_value": "00:10-00:40",
+      "text": "Good afternoon, everyone, um, and welcome to the Bitter information session for the March 2026 solicitation. This is the third solicitation under PEICO 6 default Service Program. Uh, my name's Katie Orlandy. I work for NEA Economic Consulting. NEA works as the independent evaluator for PECO's DSP 6. With me today is Luke Heald from NIERA, who will be presenting, and also representatives from Pico who will be available"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "00:40-01:10",
+      "text": "to help answer any questions we receive at the conclusion of the presentation. Uh, so, in today's presentation, I'm gonna provide the relevant background information on the DS DSP6 program, details on the qualification and bidding process, and I'll also cover solicitation-specific information including the products available, and we'll walk through the schedule. So, all lines have been placed on mute, but you can ask us written"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "01:10-01:40",
+      "text": "questions by using the chat icon. You just click on the chat icon, type in your question, and hit enter. Uh, this is also how you can get in contact with us throughout the presentation if you have any technical difficulties with Zoom. Uh, so, before we start, I just wanna, uh, make a note that any statements herein describing or referring to the documents and agreements are summaries only, and they're qualified in their entirety by"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "01:40-02:10",
+      "text": "reference to the governing documents. The governing documents are the Pennsylvania Public Utilities Commission order related to DSP 6 and dated November 7, 2024, the RFP rules, and the addendum to the RFP rules, which were issued on December 15th and. January 12th, respectively, and the Pico Energy Company, Pennsylvania Default Service Supplier Master Agreement, or uniform SMA as we'll call it today, which was also"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "02:10-02:40",
+      "text": "issued and posted to the website on December 15th. Um, so these documents are all available on PicoProcurement.com. Um, documents related to the proceeding with the commission are available on the regulatory page, um, and then all of the RFP documents, the contract are posted to the supplier information page. Uh, so, Nea serves as the third-party independent evaluator"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "02:40-03:10",
+      "text": "for solicitations held under DSP 6. Our role is to ensure a transparent process for the RFP. So specifically, we are your main point of contact. Um, so you'll come to us with questions. You'll submit documentation to us. We will ensure that the RFP rules as approved by the commission are followed and the qualifications are evaluated equitably and fairly. We will evaluate the bids on a price-only basis on the bid date, and then we will"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "03:10-03:40",
+      "text": "report to the commission on the results, um, of the solicitation. So the agenda is as follows. I'm gonna take the first half of the presentation. I'll provide background on DSP 6 program and then the specific information for March, including the products available. Um, and then I'll, I'll do a section on the RFP process, the calendar, and then walk through, uh, some slides on the contract details and rates."
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "03:40-04:11",
+      "text": "I'll then pass the presentation to Luke. Uh, he'll provide details on how to qualify to bid, uh, the bid submission process, and then he'll give an overview of the RFP website and how to get in touch with, with us throughout the solicitation if you have questions and such. And then at the end of the presentation, we can answer questions. Uh, so, under DSP 6, PECO will procure full requirement service"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "04:11-04:41",
+      "text": "for their default service customers. default service customers are those customers that do not elect to take service from an electric generation supplier or return to PEO after receiving service from an EGS. As listed in bullet 4 here, full requirement service includes energy capacity, ancillary services, certain transmission services, and alternative energy portfolio standard or AEPS requirements. Under DSP"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "04:41-05:11",
+      "text": "6, there'll be solicitations in each March and September from 2025 through 2028, um, and the supply period procured is June 1, 2025 through May 31, 2028, but there will be some contracts that extend beyond this period. In this March solicitation, there are products available for all three customer classes. The residential"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "05:11-05:41",
+      "text": "class consists of all residential customers. The small commercial class consists of commercial customers with less than 100 KW of annual peak demand, and the consolidated large commercial and industrial class, uh, which I'll refer to as CCI, consists of customers with 100 KW or greater of annual peak demand. This table here provides the payment structure, the available contract lens, and the procurement"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "05:41-06:12",
+      "text": "frequency for each of the classes. So suppliers of products for the residential and small commercial classes are paid on the basis of the supplier's average winning bid price for. Each megawatt-hour of load served. So the bid submitted is an all-in price. Products for these two classes are available twice a year in both March and September, and the contracts are for laddered and overlapping 12 and 24 month supply periods. Suppliers for the CCI class are"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "06:12-06:37",
+      "text": "paid on the basis of 3 components. So first, energy price to PGM's day ahead market at the Pico residual aggregate zone, uh, capacity obligations price to PGM's reliability pricing model, and then the supplier's average winning bid price for each megawatt-hour of load served. Um, a product for the CCI class is procured once a year in March for a 12-month supply period."
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "06:42-07:12",
+      "text": "So for each class, uh, the default load is divided into a number of tranches, so that each tranche represents a fixed percentage of the load for the class. So for the residential class, there's a total of 62 tranches, and each one represents 1.6% of the default load for this class. There are 24 tranches for small commercial, um, so each tranche represents 4.17%. Um, and then there are 8 tranches for CCI, so each tranche represents"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "07:12-07:43",
+      "text": "12.5% of the default load. This slide um here also provides the total peak and default peak, and then an approximate megawatt measure of a tranche. Uh, this data was updated as of January 2026 and would be relevant to the upcoming 26, 27 planning year. So the naming convention for each product available in the solicitation is as"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "07:43-08:13",
+      "text": "follows. Each product has 3 labels. First is the customer class, second is the length of the supply period, and third is the date of the start of the supply period. Um, so there are two products available in the solicitation for the residential class, a 12 and a 24 month product. The supply period for both of these products will start on June 1, 2026. Same deal for small commercial. The available tranches are for 12 and 24 month products starting June 1, 2026."
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "08:13-08:43",
+      "text": "And then finally, there's a single product for the CCI class, um, again, uh, starting June 1, 2026 and for a 12-month supply period. There are load caps that apply so that a supplier cannot supply more than a certain percentage of the default load for a class at any point in time. The load caps in the solicitation will account then for products that have won in solicitations under DSP 6 and even DSP 5 and have a supply period"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "08:43-09:14",
+      "text": "that are overlapping um with the upcoming supply periods starting June 1. Um, so suppliers for the residential and small commercial classes cannot supply more than 50% of the default load at any time, and suppliers for the CCI class cannot supply more than 75% of the default load at any time. And if you're looking for more information on the, on the load caps and, you know, really the, the detailed specifics of the products, you can go to the addendum"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "09:14-09:44",
+      "text": "to the RFP rules um and review that document. So, on this slide, uh, we do provide the available tranches and load caps for the residential products. So, for the 12-month product, there's 12 available tranches, and for the 24-month product, there are 9 available tranches. Um, and so, as I mentioned before, there's a total of 62 tranches for this class and a load cap of 50%. Uh, so, in the case of the residential class,"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "09:44-10:15",
+      "text": "load caps for a bidder will be calculated as 31 tranches, uh, 62 times 50% minus the tranches that a supplier is currently serving for products with a supply period that overlaps the upcoming supply period. And so we've provided here in this table, the list of the products that would overlap with the June 1 start, um, so that a bidder can calculate their load caps on their own. Um, we also provide these load caps within the bid form that's provided to qualified"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "10:15-10:45",
+      "text": "bidders. Uh, this slide addresses the load caps for the commercial products. They're calculated the same way for small commercials. So, there's 2 products available. Again, there's 6 tranches available for the 12-month product, 3 for the 24 month product. For load caps, there's a total of 24. Tranches for this class, so suppliers are constrained on the number they can bid to 12 minus um the number of tranches they're supplying for the products that are listed"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "10:45-11:15",
+      "text": "in bold on this table. Uh, the load cap for CCI is 6, and it'll apply to all bidders. So that concludes um the upfront portion with an overview of the products. I'm gonna move now to the RFP process overview and start here with the schedule. Um, so the RFP process is gonna kick off next week. We're gonna open the part one form, um, and then it's gonna proceed"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "11:15-11:45",
+      "text": "over the next 5 weeks. It's, it's pretty quick. Uh, so first, applicants can start submitting the part one proposal with their qualification materials beginning Feb 12, uh, when the form becomes available, and you must have your Part one, materials submitted by noon on February 24th. Applicants that qualify will be notified that they can submit a part two by the part one notification date on Thursday, February 26th, and then the"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "11:45-12:15",
+      "text": "following day, applicants can start submitting their part two materials, which includes posting pre-bid security. Uh, and the Part two date for the solicitation is March 5th. Uh, we'll notify bidders whether, whether they've qualified to submit bids on the part two notification date on Monday, um, March. 9th, and then the next day is the bid date, so Tuesday, March 10th. By the following day, on the 11th, uh, the independent evaluator will submit its"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "12:15-12:45",
+      "text": "report to the on the RFP results to the commission, and then the commission will render its decision on whether to accept the results by close of business the following day, March 12th. Uh, so, as I mentioned, the RFP results on the bid date are contingent on PUC approval. We're gonna submit that report on the winning bids to the PUC by the day after the bid date, and then they'll issue their"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "12:45-13:16",
+      "text": "decision, uh, within one day of receipt of that report. And then 15 days after the bid date, some information, um, including the average winning bid price will be posted to the website, uh, notably the names of winning suppliers is never, is not posted. So the proposal process is going to be entirely online. You're gonna submit the part one and the part two materials through"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "13:16-13:46",
+      "text": "online forms or by email. Um, these materials include providing required information about the bidder and then uploading some supporting documents. Uh, you'll also be required to upload email signature pages that we refer to as inserts. Uh, we will provide these inserts to you in Microsoft Word format. And you'll be able to review the rules regarding um signatures and how to complete and submit these inserts um within each document. And"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "13:46-14:16",
+      "text": "then finally, the pre-bid letter of credit, which is what you'll use to post pre-bid security with your part two, must also be submitted electronically um by email. So, as I mentioned, both part one and part two will require submission of these inserts. Um, the inserts are posted to PicoProcurement.com on the supplier information documents page at this time. Um, we just want to note up front that they're"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "14:16-14:46",
+      "text": "zipped, um, based on status of the applicant. So, if the applicant is new, meaning they have not qualified in a solicitation under DSP 6, which started with the March 2025 solicitation, uh, you'll need to download the zip file label P1 inserts new bidders. Uh, applicants that have qualified under DSP 6 but have not had a winning bid, uh, should download the zip file labeled P1 inserts previously qualified"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "14:46-15:16",
+      "text": "bidders. Um, and then applicants who have had winning bids in a solicitation under DSP 6 should start with the P1 insert's default suppliers. Um, and so it's important that you start with the right set of inserts. So if you have any questions about your status, please do, uh, get in touch with us. Um, I just also wanted to note at the bottom of this screenshot here, you can see there's a zip file labeled P2 inserts early. Uh, this zip file contains all of the inserts that require a signature and are"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "15:16-15:46",
+      "text": "due with the part 2 proposal. Uh, so, if it's convenient to you to have your officer make all of the signatures at one time, you can go ahead and submit those part two inserts early with part one, and we'll process them at that time. So, if you're a new applicant and you have not yet registered for an account to access the online forms to submit your proposal, you should go ahead and do that now, um, or as soon as possible."
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "15:47-16:14",
+      "text": "Uh, you'll register by going to picoprocurement.com and clicking on the Contact Us link on the left-hand side, um, and then clicking on register for an account link and filling in the information. Uh, you could also send us an email with the information that's um requested here in this screenshot. And so, it's the individual who registers for the account that's gonna receive the email prior to the part one window with account activation instructions."
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "16:19-16:49",
+      "text": "Uh, current account holders do not need to re-register through the website or by email. A current account holder is an applicant that is qualified to participate in a solicitation in 2024 or later under DSP 5 or 6, or an account holder that has registered as of 2024. So, for a bidder that has qualified in the last two years, uh, the representative of the last solicitation is going to receive an email with the activation link prior to the opening of"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "16:49-17:17",
+      "text": "the part one form. Um, if you're an account holder as of 2024 but you've never participated, then the individual that registered. Um, at the time when you, uh, received your first account, we'll receive the email with an activation, uh, the activation link. Um, at that time, we're also gonna send instructions for how to access and complete the form, um, and there'll be screenshots for you to, so you can work out sort of how to activate your account."
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "17:22-17:52",
+      "text": "Once your account is active, uh, you can navigate to the online forms to fill out the applications by going to DSPproposal.com. Uh, you can always access, um, this application site as well from the RFP website. Uh, there are links on both the left and right-hand side. So that concludes uh an overview of the process, and I'm gonna step through some slides now with contract details and talk a little"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "17:52-18:22",
+      "text": "bit about rates. So, the uniform SMA for DSP 6 was unchanged from DSP 5 except for the addition of the capacity proxy price true-up mechanism. We provide a link here on this slide to a red line of the current DSP 6 contract compared to DSP 5. This is just um for convenience to hopefully ease in a legal review if you have not participated still since DSP"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "18:22-18:52",
+      "text": "5. Um, notably, there's an Appendix D within the SMA and this provides to the PGM billing line items, um, and identifies the responsible party, either PIO or the default supplier for each item. Also, we want to note that default suppliers must complete an Appendix H form of generation supply report and provide a percentage breakdown of energy supplied by source by March 31st of each calendar year. And then"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "18:52-19:22",
+      "text": "lastly, a note on the contract that RFP bidders that adhere to the is the US stay protocol uh can elect for both the RFP bidder and PIO to execute an Appendix I um at the point of contract execution in order to incorporate necessary terms of that USA protocol, if it's applicable to you. The slide provides the credit requirements. So"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "19:22-19:52",
+      "text": "for the fixed price products, credit exposure to Pico is based on a calculation of mark to market exposure, that's net of accounts receivable or accounts payable to the supplier. For the spot price product, credit exposure begins at 250,000 and is recalculated monthly. So whether a supplier has to submit financial guarantees during the term of the contract will be dependent on a credit evaluation that's specified in the contract,"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "19:53-20:23",
+      "text": "um, and each RFP bidder will receive the results of a credit evaluation based on the financial documents and ratings that are provided in the Part one proposal with the Part one notification, which will be well ahead of contract execution. If a financial guarantee is required, it can be posted in the form of cash, um, a letter of credit, or in the form of a guarantee, and there are standard forms of the guarantee and letter of credit that are posted and available already as exhibits to the uniform"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "20:23-20:53",
+      "text": "SMA. Uh, so, default suppliers are responsible uh for providing alternative energy credits during the term of the uniform SMA for PIO to comply with its alternative Energy Portfolio Standard Act requirements. Um, an alternative energy credit is issued for each megawatt-hour of generation from a qualified alternative energy system. All solar credits must"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "20:53-21:23",
+      "text": "be compliant and eligible to be retired in Pennsylvania. Um, if any requirement under the AEPS Act changes during the term of the SMA, then it's the default suppliers who are responsible to comply with new obligations. Uh, the current obligation for each type of AEC is provided here at the bottom of this slide. Uh, we want to note that each default supplier, um, if you win during the transaction confirmation process,"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "21:23-21:53",
+      "text": "will be required to specify the average cost for each type of AEC, um, that will be supplied. So, under the terms of the uniform SMA, a default supplier's AEPS obligation may be reduced by a number of AECs allocated by PIO to default suppliers. Um, the number of AECs per tranche that will be allocated towards the supplier's obligation for the"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "21:53-22:24",
+      "text": "products available in the solicitation are provided here in this table. Um, but please note that any Uh, of these Pico AECs that are allocated to your obligation will remain the property of Pico, and they're not transferred to the supplier. This slide provides just a few details here on rates. Uh, so the default service rates for a class are calculated on the basis of prices determined"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "22:24-22:54",
+      "text": "through the RFP and incorporate a quarterly true-up, um, and administrative costs. For the residential class, rates also include purchases by Pico to serve approximately 1% of their default load. Uh, information about how Pico serves this 1% is provided in the rules, and new for DSP 6, Pico will be holding a solar RFP to contract directly with solar projects for energy capacity and AECs to offset spot"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "22:54-23:23",
+      "text": "purchases related to this 1%. PECO also offers time of use default service rate options for their residential and small commercial default customers with smart meters. Uh, the TOU options are not applicable to customers in PEO's customer assistance program. Um, and we have a link here at the bottom of the slide that you can use to go to a default service rate calculation model, um, if you'd like to review that."
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "23:27-23:58",
+      "text": "So on this final slide here in this section, we provide some details on PEICO's agreement with the New York Power Authority. So, under a multi-state agreement, PECO receives for the benefit of his residential customers an annual allocation of capacity and associated energy from the Saint Lawrence Hydroelectric Project that's operated by NAIPA. Uh, the allocation is dependent upon the number of residential customers that PIEO serves, and it's 5. 0.807"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "23:58-24:28",
+      "text": "megawatts for the energy year 2526. Um, importantly, the supplier's residential tranches, um, are the share of the default load for the residential class that excludes this allocation. Suppliers are not responsible for any products or services related to this allocation from NIAIPPA. Uh, yep. So with that, I'm gonna pass the presentation over to Luke, and he's gonna, um, start the second half, um,"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "24:28-24:55",
+      "text": "with details about how to qualify to bid. All right, thank you, Katie. Um, in this section, I'll go over the details of the RFP process and how to qualify. This will include both the Part 1 and part 2 proposals. We also encourage you to refer to both the RFP rules and the addendum to the RFP rules, which are posted to the documents page of the RFP website."
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "25:00-25:30",
+      "text": "The RFP process proceeds through several stages. The first stage is the optional alternate guarantee process, which I'll discuss on the following slide. This process is strictly optional, and the first deadline related to this process has already passed. All applicants that want to qualify to submit bids must complete the part one proposal to meet the qualification standards of the RFP. Only RFP bidders that have successfully completed the part 1 proposal can move on to the Part two proposal. Bidders that submitted successful part 1 proposal will"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "25:30-26:00",
+      "text": "be able to participate in a bid submission training, and bidders that successfully complete the part 1 and part 2 proposals will become eligible to submit bids on the bid date. As I mentioned on the previous slide, the alternate guarantee process is entirely optional, and the first deadline related to the alternate guarantee process has now passed. This process is for RFP bidders that have corporate policies that preclude them from using the standard form of the guarantee appended"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "26:00-26:31",
+      "text": "to the uniform SMA. Bidders may use an alternate form of guarantee and request consideration from PICO for the use of that alternate form. The deadline to request a review of this form was January twenty-seventh. Separately, RFP bidders will have the opportunity to propose modifications to the standard guarantee during the part one window. So for purposes of completing the part one proposal, there are 3 types of bidders. The online part one form is dynamic and allows for an abbreviated process for default suppliers"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "26:31-27:01",
+      "text": "and previously qualified bidders, meaning that these bidders will be able to skip certain sections and items um that they've already completed in a prior solicitation under DSP 6. The 3 types of bidders are new bidders that have not yet submitted a successful part 1 proposal under DSP 6. Previously qualified bidders that have submitted a successful part one proposal under DSP 6, but have not won tranches, and default suppliers that have qualified and won tranches and executed the uniform SMA with Pico under DSP"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "27:01-27:31",
+      "text": "6. As I go through the next couple of slides, there will be notes to let you know which bidders must submit the information as listed. There are 6 discrete requirements for the part 1 proposal. First, applicants must submit contact information for the RFP bidder and the officer who will be able to execute the contract and bind the bidder. This individual will be responsible for signing all the certifications and representations in both the part 1 and"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "27:31-28:01",
+      "text": "Part 2 proposals. The representative is the individual who will serve as the main point of contact for the bidder, and optionally the bidder may submit contact information for up to 3 nominees who will be copied on correspondence between the bidder and the independent evaluator. Second, bidders must submit financial information, including the most recent quarterly financial statements and credit ratings. Additional information will be required for bidders submitting a proposal under an agency agreement. Third, bidders are required to submit information to prepare the uniform"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "28:01-28:30",
+      "text": "SMA should they have winning bids. If the bidder elects not to provide this information with the part 1 proposal and does have winning bids, they will be required to provide it after the bid date. Next, the officer is required to make a number of representations and certifications, including accepting the terms of the uniform SMA and agreeing to the RFP rules. Bidders have the option to submit the representations required by the part 2 proposal during the part 1 window for early processing. 5th"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "28:31-29:01",
+      "text": "Bidders that are foreign entities or relying on the financial standing of a foreign guarantor will be required to provide additional documents for execution of the SMA. Drafts of these documents can be submitted with the Part one proposal. And lastly, the sixth section is provided for bidders to explain why any of the required information as listed above was not provided or upload any additional documentation. As a reminder, the Part one proposal is due by February or Tuesday, February 24th. During the part one window,"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "29:02-29:32",
+      "text": "bidders have the opportunity to request modifications to the standard letters of credit and the standard guarantee. This process is optional, and any proposed modifications should be provided in Microsoft Word format with track changes clearly showing all requested modifications. Pico will review requested modifications, and responses to the standard pre-bid letter of credit or standard guarantee will be provided within 2 business days. For the post-bid letter of credit, the response will be provided within 7 business days. Any new modifications"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "29:32-30:02",
+      "text": "are then added to the list of acceptable modifications that are currently posted to the RFP website, so any bidder can use an approved modification on these lists, even if they were not the one that initially requested it. You do not need to submit a redline version of the standard pre-bid letter of credit if you're utilizing modifications already included in the preliminary list of acceptable modifications, which is posted to the RFP website. We encourage bidders to review this list of acceptable modifications that have already been approved by Pico before proposing their own modifications."
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "30:04-30:35",
+      "text": "When you submit the online form, we will promptly review your submission. After you submit, your access to the online form will be temporarily removed. You will either receive a complete notice, meaning all required information has been provided, or a deficiency notice listing the items that are deficient or require clarification. Bidders will receive notice about the status of the proposal on the same business day if the submission was received before noon. If the submission is received after noon, the bidder will receive notice by noon on the next business day. Bidders are generally given until"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "30:35-31:04",
+      "text": "the part one date or one business day to respond to a first deficiency notice. Bidders that complete the part one proposal will be notified whether they're qualified to submit a part two proposal by the part one notification date on Thursday, February 26th. The part one notification also includes a credit assessment, a customized customized bid form, and instructions on how to submit the bid form and confidential login information necessary to participate in the bid submission training and on the bid date."
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "31:08-31:39",
+      "text": "Next, for the part two proposal, bidders submit an online form with supporting documents, including additional certifications and representations made by the officer. RFP bidders that are relying on the financial standing of a guarantor or with a foreign entity as the bidder, guarantor or principal will have additional requirements. For example, bidders relying on the financial standing of the guarantor must submit a letter of intent to provide a guarantee, which is signed by the guarantor. All bidders must submit a pre-bid letter of credit as a part of the part two proposal."
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "31:39-32:09",
+      "text": "The pre-bid letter of credit must be submitted as an electronic PDF file via electronic means only to Pico procurement at Nero.com. All of these materials required with the part two proposal are due by Thursday, March 5th. The pre-bid letter of credit must be in an amount of $250,000 per tranche bid on the residential and small commercial products, and $125,000 per tranche bid on the CCI product. This means the maximum amount to post for a bidder planning to bid on all tranches"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "32:09-32:39",
+      "text": "available is $7.5 million for fixed price products and $750,000 for the spot price product. Please note that depending on the bidder specific load caps based on the number of tranches currently being served, it is possible that you won't be able to bid on all of the tranches. All bidders must use the standard bid form of the pre-bid letter of credit or or only incorporate approved modifications that are posted to the RFP website. I will now discuss the"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "32:39-33:09",
+      "text": "bid submission and post bid processes. A bid is a priced in dollars per megawatt hour for one tranche of a product. The bid is automatically rounded to the nearest scent using standard rounding rules. The officer will be required to certify that the bids submitted are binding until 6 business days after the bid date. A bid must be supported by sufficient pre-bid security, and the independent evaluator will verify this is the case when reviewing a bidder's bid form. Bids will be evaluated by the independent"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "33:09-33:39",
+      "text": "evaluator on a price-only basis. This current slide provides an example of the bid form. The independent evaluator provides each bidder a personalized bid form to be submitted on the bid date, as well as for training purposes for bid submission trading with its part one notification. The bid form provides an area for the bidder to enter prices, where a price in each cell serves as a bid on a single tranche. The bid form will provide running totals for the bidder's convenience, as well as check whether the bids entered in the bid form exceed any load"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "33:39-34:10",
+      "text": "caps the bidder may have. Load caps will be hardcoded by the independent evaluator for each bidder. Bids must be submitted between 10:00 a.m. and 120 Eastern time on Tuesday, March 10th, which is the bid date. Bids are submitted online through a secure file transfer system. A member of the independent evaluator team will call the bidder and confirm receipt within 30 minutes of receiving their submission. Bidders will have the opportunity to correct any errors, if there are any, and for this reason, we encourage all bidders to submit early."
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "34:10-34:40",
+      "text": "Bidders will have at a minimum 10 minutes to resubmit a non-conforming bid form. This process is further outlined in the bidder guide provided with the part one notification. By 3 p.m. on the bid date, the independent evaluator will inform any bidders that submitted bids whether any of their bids are being identified to the commission as lowest price bids. The results remain provisional until approved by the commission, whose decision is expected to be made by March 12th. Bidders are encouraged to participate in a training session on March 4th,"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "34:40-35:10",
+      "text": "during which members of the independent evaluator team will be available to answer questions about the bid submission process, and bidders will be able to practice the bid date procedures in full. Following the independent evaluators notification to bidders on the bid date, bidders will be asked to provide information to prepare the uniform SMA and guarantee, if not already provided with the part one proposal. The commission is expected to provide its decision regarding the results by March 12th, at which point the independent evaluator provides PIO with the uniform"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "35:10-35:40",
+      "text": "SMA, transaction confirmations, and guarantee. Pico will then execute these contract documents and send the documents to winning bidders to execute using a digital signature, as well as to post any additional security as necessary by March 17th. 15 days after the bid date, the independent evaluator will post certain information about winning bid prices on the RFP website, namely the weighted average winning bid price by product and the number of tranches of each product procured. The names"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "35:40-36:11",
+      "text": "of the winning suppliers will not be released. And finally, I'll provide some information related to the RFP website Pop-procurement.com. The RFP website is a central source of information related to the RFP including supplier and regulatory documents, a data room containing historical data, a calendar page containing important dates related to the solicitation, a contact us page where you can register to receive emails regarding the RFP,"
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "36:11-36:39",
+      "text": "and an archive page with materials provided in previous solicitations and the results of previous solicitations. Bidders can ask the independent evaluator questions through the Contact Us page of the website, pictured in the screenshot below, or by emailing us at Piccoprocurement@mira.com. The independent evaluator aims to answer questions within 2 business days and post questions in their answers to the RFP website on the FAQs page after removing any identifying information."
+    },
+    {
+      "unit_type": "timestamp",
+      "unit_value": "36:42-36:45",
+      "text": "This now concludes the presentation portion of the webcast."
+    }
+  ]
+}

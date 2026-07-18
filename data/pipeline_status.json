@@ -1,0 +1,64 @@
+{
+  "stages": [
+    {
+      "stage": "scrape",
+      "label": "Scraping site(s)",
+      "status": "done",
+      "detail": "5 link(s) from 1 URL(s)"
+    },
+    {
+      "stage": "upload",
+      "label": "Downloading & uploading to S3",
+      "status": "done",
+      "detail": "5 file(s): 5 already_uploaded"
+    },
+    {
+      "stage": "record_metadata",
+      "label": "Recording metadata",
+      "status": "done",
+      "detail": null
+    },
+    {
+      "stage": "dedupe",
+      "label": "Deduplicating",
+      "status": "done",
+      "detail": null
+    },
+    {
+      "stage": "expand_zips",
+      "label": "Expanding ZIPs",
+      "status": "done",
+      "detail": null
+    },
+    {
+      "stage": "extract_text",
+      "label": "Extracting text",
+      "status": "done",
+      "detail": null
+    },
+    {
+      "stage": "transcribe",
+      "label": "Transcribing audio",
+      "status": "done",
+      "detail": null
+    },
+    {
+      "stage": "chunk",
+      "label": "Chunking",
+      "status": "done",
+      "detail": null
+    },
+    {
+      "stage": "setup_index",
+      "label": "Setting up vector index",
+      "status": "done",
+      "detail": null
+    },
+    {
+      "stage": "embed",
+      "label": "Embedding & storing",
+      "status": "done",
+      "detail": null
+    }
+  ]
+}

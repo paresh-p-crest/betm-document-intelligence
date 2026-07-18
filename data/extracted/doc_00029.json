@@ -1,0 +1,251 @@
+{
+  "document_id": "doc_00029",
+  "filename": "PECO DSP VI March 2026 Webcast_2-4-2026.pdf",
+  "units": [
+    {
+      "unit_type": "page",
+      "unit_value": "1",
+      "text": "Bidder Information Session\nDSP VI\nMarch 2026 Solicitation\nKatie Orlandi, NERA\nLuke Heald, NERA\nFebruary 4, 2026"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "2",
+      "text": "Questions?\n\u2022 All lines have been placed on mute, but you may submit written questions throughout the \npresentation.\n\u2022 To submit questions to the panelists, please click on the \u201cChat\u201d icon on the bottom of your \nscreen. The chat panel will appear on the right. Type in your question and click \u201cEnter\u201d.\n2"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "3",
+      "text": "Disclaimer\nAny statements herein describing or referring to documents and agreements are summaries \nonly and are qualified in their entirety by reference to such governing documents.\nThese governing documents are: \n\u2022 Commission Opinion and Order related to PECO\u2019s Sixth Default Service Program (\"DSP VI\") in \nDocket No. P-2024-3046008 and dated November 7, 2024\n\u2022 RFP Rules and the Addendum to the RFP Rules (posted December 15, 2025 and January 12, 2026, \nrespectively)\n\u2022 PECO Energy Company Pennsylvania Default Service Supplier Master Agreement (\u201cUniform SMA\u201d) \n(posted December 15, 2025)\nPlease see the RFP website for complete documentation:\nhttps://www.pecoprocurement.com/\n3"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "4",
+      "text": "NERA is the Independent Evaluator\n\u2022 To ensure a transparent process for the RFP, PECO Energy Company has hired NERA to be the \nthird-party Independent Evaluator for the solicitations\nNERA's role is:\n\u2022 To be the main point of contact with RFP Bidders\n\u2022 To ensure the RFP Rules, as approved by the PUC, are followed\n\u2022 To ensure Bidder Qualifications are evaluated equitably and fairly\n\u2022 To evaluate Bids on a price-only basis\n\u2022 To present the results to the Commission\n4"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "5",
+      "text": "Agenda\n\u2022 Overview of DSP VI and Products in this Solicitation\n\u2022 RFP Process Overview\n\u2022 Contract Details and Rates\n\u2022 RFP Process Details \n\u2022 RFP Website\n\u2022 Questions\n5"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "6",
+      "text": "Overview of DSP VI\nProducts in this Solicitation\n6"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "7",
+      "text": "DSP VI Overview\n\u2022 Default Service customers are those who:\n\u2022 Do not elect to take service from an EGS or\n\u2022 Return to PECO after receiving service from an EGS\n\u2022 Eight (8) solicitations to procure Default Service supply held in March and September of each year \n2025 \u2013 2028\n\u2022 Supply procured generally for the period June 1, 2025 to May 31, 2028, but some contracts \nextend beyond June 2028. \n\u2022 Full requirements service includes energy, capacity, ancillary services, certain transmission services, \nand Alternative Energy Portfolio Standard (\"AEPS\") requirements\n7"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "8",
+      "text": "Customer Classes in DSP VI\nClass\nDescription\nCriteria\nRES\nResidential\nAll Residential Customers\nSC\nSmall Commercial\nLess than 100 kW of annual peak demand\nCCI\nConsolidated Large Commercial and \nIndustrial\n100 kW or greater of annual peak demand\n8"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "9",
+      "text": "Product Characteristics\nClass\nBasis\nContract Lengths\nProcurement \nFrequency\nRES\nFixed Price\nSupplier is paid on the basis of:\n\u2022\nSupplier\u2019s average winning bid price for \neach MWh of load served\n\u2022\nPrice is an all-in price\nLaddered and overlapping \none-year and two-year \nproducts\nTwice a year\nSC\nCCI\nSpot Price\nSupplier is paid on the basis of:\n\u2022\nEnergy priced to PJM's Day-Ahead spot \nmarket (PECO_RESID_AGG zone) \n\u2022\nCapacity obligations priced to RPM \n\u2022\nSupplier\u2019s average winning bid price for \neach MWh of load served\n12 months\nOnce a year\n9"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "10",
+      "text": "DSP VI Tranches\nClass\nTotal Tranches\n% Size of a \nTranche\nTotal Peak \n(MW)\nDefault Peak  \n(MW)\nMW-\nMeasure of a \nTranche\nRES\n62\n1.60%\n4,072.83\n3,250.95\n51.91\nSC\n24\n4.17%\n1,075.71\n572.26\n23.84\nCCI\n8\n12.50%\n2,985.48\n242.95\n30.37\n\u2022 Default Load for each Class is divided into tranches, each representing a fixed percentage of the \nDefault Load for the Class\n10"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "11",
+      "text": "Products in this Solicitation\n\u2022 A product has three labels: the Class, the length of the supply period, and the start of the supply \nperiod\n\u2022 Products procured in this solicitation:\n\u2022 RES-12-Jun26 and RES-24-Jun26\n\u2022 SC-12-Jun26 and SC-24-Jun26\n\u2022 CCI-12-Jun26\n\u2022 Load caps:\n\u2022 RES and SC Classes: Default Service customers of these classes have no greater than a 50% \nexposure to any one Default Supplier at any given time\n\u2022 CCI Class: Default Service customers of this class have no greater than 75% exposure to any one \nDefault Supplier at any given time\n\u2022 Solicitation specific information, including the number of available tranches by product and load \ncaps, are located in the Addendum to the RFP Rules\n11"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "12",
+      "text": "Residential Products and Load Caps\nProducts\nAvailable \nTranches\nLoad Caps Apply to an RFP Bidder \nWhen an RFP Bidder:\nLoad Caps\nRES-12-\nJun26\n12\nWon more than 19 RES-24-Dec24 tranches \nunder DSP V and RES-24-Jun25, RES-12-\nDec25, and RES-24-Dec25 tranches under \nDSP VI\n31 less RES-24-Dec24 \ntranches won under DSP V  \nand less RES-24-Jun25, \nRES-12-Dec25, and RES-24-\nDec25 tranches won under \nDSP VI\nRES-24-\nJun26\n9\nWon more than 22 RES-24-Dec24 tranches \nunder DSP V and RES-24-Jun25, RES-12-\nDec25, and RES-24-Dec25 tranches under \nDSP VI\n12"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "13",
+      "text": "Commercial Products and Load Caps\nProducts\nAvailable \nTranches\nLoad Caps Apply to an RFP Bidder \nWhen an RFP Bidder:\nLoad Caps\nSC-12-Jun26\n6\nWon more than 6 SC-24-Dec24 tranches \nunder DSP V and SC-24-Jun25, SC-12-\nDec25, and SC-24-Dec25 under DSP VI \n12 less SC-24-Dec24 \ntranches won under DSP V \nand less SC-24-Jun25, SC-\n12-Dec25, and SC-24-\nDec25 under DSP VI\nSC-24-Jun26\n3\nWon more than 9 SC-24-Dec24 tranches \nunder DSP V and SC-24-Jun25, SC-12-\nDec25, and SC-24-Dec25 under DSP VI \nCCI-12-\nJun26\n8\nLoad Caps always apply\n6\n13"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "14",
+      "text": "RFP Process Overview\n14"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "15",
+      "text": "Schedule\nMONDAY\nTUESDAY\nWEDNESDAY\nTHURSDAY\nFRIDAY\nFebruary\n9\n10\n11\n12\n13\nPart 1 Form \nAvailable\n16\n17\n18\n19\n20\nDecision on \nAlternate Guaranty \nForms\nPart 1 Window \nOpens\n23\n24\n25\n26\n27\nPart 1 Date (Part 1 \nWindow Closes)\nPart 1 Notification \nDate\nPart 2 Window \nOpens\nMarch\n2\n3\n4\n5\n6\nBid Submission \nTraining\nPart 2 Date (Part 2 \nWindow Closes)\n9\n10\n11\n12\n13\nPart 2 Notification \nDate\nBid Date (Bids are \nDue)\nIE Provides Report to \nthe Commission\nCommission \nDecision (close of \nbusiness)\n15"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "16",
+      "text": "PUC Approval Process\n\u2022 RFP results are contingent on final PUC approval\n\u2022 Independent Evaluator submits confidential report on lowest-priced bids to PUC on the day after \nBid Date\n\u2022 The PUC will issue a decision within one business day of receipt of confidential report\n\u2022 Information regarding solicitation released within 15 days of the close of the solicitation\n16"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "17",
+      "text": "Proposal Process is Entirely Online\n\u2022 Part 1 and Part 2 Proposal will be submitted through online forms\n \nThe Proposal process is entirely online\n\u2022 Provide required information\n\u2022 Upload or email supporting documents\n\u2022 Upload or email signature pages (\u201cInserts\u201d)\n\u2022 The Pre-Bid Letter of Credit submitted by electronic means\n17"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "18",
+      "text": "Download Inserts from the RFP Website\n18"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "19",
+      "text": "Registering for an Account\n19"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "20",
+      "text": "Current Account Holders and Account Activation\n\u2022 Current account holders do not need to re-register for an account to access the online forms\n\u2022 For bidders that qualified to participate in a solicitation under DSP V in 2024, or DSP VI in \n2025, the email to activate the account will be sent to the Representative of the RFP Bidder\n\u2022 For account holders that registered for an account under DSP V in 2024, or DSP VI in 2025, the \nemail to activate the account will be sent to the person that registered for the account\n\u2022 All account holders including current account holders listed on this slide must activate \ntheir account anew for this solicitation by following the instructions provided in the email\nThe Independent Evaluator will send instructions for accessing and completing the online \nqualification forms to current and new account holders prior to the opening of the Part 1 Window\n20"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "21",
+      "text": "Accessing the Proposal Website\n\u2022 The URL for the online form \nwebsite is dspproposal.com\n\u2022 The site is also accessible from \nlinks on the RFP website\n21"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "22",
+      "text": "Contract Details and Rates\n22"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "23",
+      "text": "Contract under DSP VI\n\u2022 The Uniform SMA for DSP VI is unchanged from DSP V except for the addition of the capacity \nproxy price true-up mechanism\n\u2022 A redline to the DSP V version was filed with the petition for DSP VI as PECO Exhibit SD-3 \nbeginning on page 204 and is available on the PUC\u2019s website here:\nhttps://www.puc.pa.gov/pcdocs/1815136.pdf  \n\u2022 Appendix D includes the PJM Billing Statement line items and identifies the responsible party for \neach item\n\u2022 Default Suppliers are required to complete Appendix H Form of Generation Supply Report with a \npercentage breakdown of energy supplied by source by March 31 of each calendar year\n\u2022 RFP Bidders that adhere to the ISDA U.S. Stay Protocol may elect for both the RFP Bidder and PECO \nto execute Appendix I at the point of contract execution to incorporate necessary terms of the ISDA \nU.S. Stay Protocol\n\u2022 Please see Appendix I of the Uniform SMA posted to the RFP website for additional information\n23"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "24",
+      "text": "Credit Requirements\n\u2022 For fixed-price products, credit exposure to PECO is based on Mark-to-Market exposure \ncalculations net of Accounts Receivable / Accounts Payable to Supplier\n\u2022 For spot-price products, credit exposure begins at $250,000/tranche and is recalculated each \nmonth:\n\u2022 Multiplied by the ratio of current PLC/tranche to MW-measure\n\u2022 Pro-rated by calendar days remaining in delivery period\n\u2022 Performance assurance requirements will depend upon a credit evaluation using criteria specified \nin the Uniform SMA\n\u2022 Standard Guaranty and Post-Bid Letter of Credit provided as exhibits to Uniform SMA\n24"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "25",
+      "text": "AEPS Requirements\n\u2022 Default Suppliers are responsible for providing Alternative Energy Credits (\u201cAECs\u201d) during the \nterm of the Uniform SMA for PECO to comply with the AEPS Act, as well as other Orders, \nregulations and rules\n\u2022 Each AEC is issued for each MWh of generation from a qualified alternative energy system \n\u2022 All solar credits must be compliant and eligible to be retired in Pennsylvania in accordance with \nimplementation of Act 40 of 2017; all tier II credits must be compliant and eligible to be retired in \nPennsylvania in accordance with implementation of Act 114 signed into law in November 2020\n\u2022 If AEPS requirements change Default Suppliers are responsible to comply with any new obligations\n\u2022 Each Default Supplier specifies the average cost for Non-Solar Tier I, Solar Tier I and Tier II AECs as \npart of the Transaction Confirmation process\nPercent of Total Retail Electric Sales\nReporting Period\nTier I\nSolar Tier I\nTier II\n6/1/21 \u2013 5/31/28\n8.00%\n0.5000%\n10.00%\n25"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "26",
+      "text": "PECO Allocation of Separately Procured AECs\n\u2022 Under the Uniform SMA, a Default Supplier\u2019s AEPS obligation may be reduced by a number of AECs \nallocated to the Default Supplier in the Transaction Confirmation\n\u2022 Any PECO AECs allocated to Default Supplier\u2019s AEPS Obligation remain the property of PECO \nand are not transferred to the Supplier\n\u2022 AECs will be allocated to each tranche as follows:\nTier I (Solar) AECs Per Tranche\nProduct\nSupply Period\nEY 26/27\nEY 27/28\nRES-12-Jun26\n6/1/2026 \u2013 5/31/2027\n121\n--\nRES-24-Jun26\n6/1/2026 \u2013 5/31/2028\n121\n121\nSC-12-Jun26\n6/1/2026 \u2013 5/31/2027\n82\n--\nSC-24-Jun26\n6/1/2026 \u2013 5/31/2028\n82\n82\nCCI-12-Jun26\n6/1/2026 \u2013 5/31/2027\n688\n--\n26"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "27",
+      "text": "Rate Translation: Determination of Retail Rates\n\u2022 The Default Service rates for a Class are calculated on the basis of prices determined through the \nRFP \n\u2022 For the RES Class, rates also include purchases by PECO for approximately 1% of the Default Load\n\u2022 PECO to hold Solar RFP under DSP VI to offset spot purchases to serve the approximately 1% \n(more information in Paragraph I.1.11. of the RFP Rules)\n\u2022 Rates also incorporate a quarterly true-up and administrative costs (See PECO's GSA Tariff)\n\u2022 PECO offers TOU default service rate options for RES and SC default customers with smart meters \n(except for customers in PECO\u2019s Customer Assistance Program) \n\u2022 A Default Service rate calculation model is posted to the PECO website:\n\u2022 https://www.peco.com/MyAccount/MyService/Pages/ElectricPricetoCompare.aspx\n27"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "28",
+      "text": "New York Power Authority Contract\n\u2022 Under a multi-state arrangement, PECO receives for the benefit of its residential customers an \nannual allocation of capacity and associated energy from the St. Lawrence hydroelectric project \noperated by the New York Power Authority (NYPA) and administered by the Allegheny Electric \nCooperative, Inc as NYPA\u2019s bargaining agent \n\u2022 Allocation is dependent upon the number of residential customers PECO serves; PECO\u2019s allocation \nfor energy year 2025/26 is 5.807 MW\n\u2022 Supplier\u2019s residential tranches are a share of the Default Load for the Residential Class, which \nexcludes this allocation\n28"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "29",
+      "text": "RFP Process Details\n29"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "30",
+      "text": "Overview of RFP Process\nBid Submission\nPart 2 Proposal\nBid Submission Training\nPart 1 Proposal\nAlternate Guaranty Process \n(optional)\nDeadline passed\n30"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "31",
+      "text": "Alternate Guaranty Process (optional)\n\u2022 RFP Bidders with corporate policies that preclude them from using the standard guaranty can \nrequest consideration by PECO for an alternate guaranty form\n\u2022 Requests for review were due by January 27, 2026\n\u2022 RFP Bidders will have the opportunity to propose modifications to the Standard Guaranty during \nthe Part 1 Window\n31"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "32",
+      "text": "Part 1 Proposal\nThere are three types of RFP Bidders for the purposes of the Part 1 Proposal:\n1.\nNew RFP Bidders (that have not previously qualified under DSP VI)\n2.\nPrev Qual \u2013 Not DS (that have previously qualified but have not executed a Uniform SMA \nfor tranches won under DSP VI)\n3.\nDefault Suppliers (that have previously qualified and have executed a Uniform SMA for \ntranches won under DSP VI)\nDefault Suppliers and Prev Qual \u2013 Not DS RFP Bidders may be eligible to use an abbreviated \nPart 1 Proposal Process\n32"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "33",
+      "text": "Part 1 Requirements\n1.\nContact Information (section 1)\n\u2022 List Name and Address of the RFP Bidder\n\u2022 Designate an Officer and Representative\n\u2022 Nominees (optional)\n2.\nFinancial and Credit Requirements (section 2)\n\u2022 Quarterly financial statements and credit ratings\n\u2022 Additional requirements for Agency Agreement (if applicable)\n3.\nInformation to prepare the Uniform SMA (section 3)\n\u2022 RFP Bidders either submit the required information or certify to providing \nthe information after the Bid Date\n33\nAll Bidders\nAll Bidders\nNew and Prev \nQual \u2013 Not DS"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "34",
+      "text": "Part 1 Requirements (continued)\n4.\nMake Representations and Certifications (section 4)\n\u2022 Bidders have the option to submit the representations required by the \nPart 2 Form during the Part 1 Window for early processing\n5.   Foreign RFP Bidders and Foreign Entities (section 5)\n6.   Justification of Omissions (section 6)\n\u2022 If any of the information cannot be provided, explain here to avoid a \nDeficiency Notice\n\u2022 Also, space for additional uploads\nPart 1 Proposals are due on Tuesday, February 24, 2026.  \n34\nAll Bidders\nAll Bidders\nAll Bidders"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "35",
+      "text": "Section 3: Modifications to Credit Instruments\n\u2022 RFP Bidders may submit requests for modifications to the Standard Letters of Credit (LOCs) \nand Standard Guaranty\n\u2022 Responses to proposed Pre-Bid LOC and Standard Guaranty modifications within 2 business days\n\u2022 Responses to proposed Post-Bid LOC modifications within 7 business days\n\u2022 All approved modifications are posted to the Supplier Information page of the RFP website before \nthe Part 2 Window\nCheck list before proposing \nmodifications\nGo to Pecoprocurement.com\u2794 Supplier \nInformation\u2794 Documents\n35"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "36",
+      "text": "Proposal Review Process\n\u2022 When you submit the online form the Independent Evaluator will review your proposal promptly\n\u2022 During the evaluation of your proposal, your account will be temporarily locked\n\u2022 If deficiencies are noted, Bidders are advised:\n\u2022 On the same day if materials received before noon\n\u2022 Next business day otherwise\n\u2022 A deficiency notice will list the items that are deficient or require clarification and bidders will \ngenerally have until the deadline for the Part 1 Proposal or one (1) business day to respond to a first \nrequest for additional information\n36"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "37",
+      "text": "Part 1 Notification\n\u2022 An RFP Bidder is notified whether it has qualified to submit a Part 2 Proposal by Thursday, \nFebruary 26, 2026 (the Part 1 Notification Date)\nContents\n1.\nCredit assessment based on financials submitted with the Part 1 Proposal\n2.\nCustomized Bid Form and instructions for bid submission\n3.\nConfidential login information to test secure file transfer system during training and to submit \nBids on the Bid Date\n37"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "38",
+      "text": "Part 2 Requirements\nOnline Form\n1.\nCertifications and Representations\n2.\nRFP Bidders have additional requirements if\n\u2022 relying on the financial standing of a RFP Guarantor\n\u2022 submitting a Proposal with a foreign entity as RFP Bidder, Guarantor or Principal\nPre-Bid Letter of Credit submitted electronically\n3.\nThe Pre-Bid Letter of Credit must be submitted as an electronic PDF file via electronic means only \nto the Independent Evaluator at PECOProcurement@nera.com\nPart 2 Proposals are due on Thursday, March 5, 2026.  \n38"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "39",
+      "text": "Part 2 Proposal Credit Requirements\n\u2022 All RFP Bidders must submit an executed Pre-Bid Letter of Credit\n\u2022 $250,000 per tranche bid on the RES and SC products\n\u2022 $125,000 per tranche bid on the CCI product\n\u2022 Maximum amount of Pre-Bid Letter of Credit: \n\u2022 $7.5M for fixed-price, $750,000 for spot-price\n\u2022 Depending on bidder-specific load caps, it is possible that an RFP Bidder will not be able to bid \non all tranches\n\u2022 Must use standard form, or standard form incorporating only approved modifications posted to \nthe RFP website\n39"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "40",
+      "text": "Bid Submission Process\n40"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "41",
+      "text": "What is a Bid?\n\u2022 A Bid is a price in $/MWh for one tranche of a product\n\u2022 Automatically rounded to the nearest cent\n\u2022 Binding until six (6) business days after the Bid Date\n\u2022 Must be supported by sufficient security\n\u2022 Bids will be evaluated by the Independent Evaluator on a price-only basis \n41"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "42",
+      "text": "Bid Form\nEnter Prices\nCheck Load \nCaps\nRunning \nTotals\n42"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "43",
+      "text": "Bid Date Process\n\u2022 Bids must be submitted between 10 AM and 12 PM noon on Tuesday, March 10, 2026 (Bid \nDate)\n\u2022 Bids submitted online through a secure file transfer system \n\u2022 Independent Evaluator calls and confirms receipt within 30 minutes\n\u2022 RFP Bidders have an opportunity to correct errors.  RFP Bidders are encouraged to submit \nearly for this reason!\n\u2022 RFP Bidders will have at minimum 10 minutes to resubmit a non-conforming Bid Form\n\u2022 By 3 PM on the Bid Date, Independent Evaluator determines lowest-priced bids, and informs \nRFP Bidders whether they are provisional winners\nRFP Bidders may participate in a training session on \nWednesday, March 4, 2026\n43"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "44",
+      "text": "Post-Bid Process from the RFP Rules\nMar. 10\n(by 3PM)\n\u2022 Independent Evaluator notifies RFP Bidder \nMar. 11\n(by 12PM)\n\u2022 RFP Bidders provide info to prepare SMA and guaranty (if applicable) if not provided with P1 Proposal\nMar. 12\n\u2022 PUC issues a decision\nMar. 16\n(by 12PM)\n\u2022 PECO executes Transaction Confirmations, SMAs, and guaranty using digital signature and emails \ndocuments to winning suppliers\nMar. 17\n(by 2PM)\n\u2022 RFP Bidders execute the Uniform SMA (including transaction confirmation) and guaranty (if applicable) \nusing a digital signature and return the documents by email; post additional security (if needed) by \nclose of business on March 17\n44"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "45",
+      "text": "Information Released to Public\n\u2022 Key information about prices is released 15 days after the solicitation:\n\u2022 Weighted average price for each product procured\n\u2022 Number of tranches of each product procured\n45"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "46",
+      "text": "The RFP Website\n46"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "47",
+      "text": "Central Source for RFP Information\n\u2022 Supplier and regulatory documents\n\u2022 Data Room with historical data \n\u2022 Calendar page\n\u2022 Contact us page to register to receive email announcements \n\u2022 Archive page of postings from past solicitations\n47\nhttps://pecoprocurement.com/"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "48",
+      "text": "Ask a Question\n\u2022 Contact Us / Ask a Question\n\u2022 RFP Bidder questions answered within 2 business days \n\u2022 New FAQs posted to RFP website every Wednesday (without identifying information)\n\u2022 Supplier Information / FAQs\n\u2022 Alternatively, you can email your questions to pecoprocurement@nera.com\n48"
+    },
+    {
+      "unit_type": "page",
+      "unit_value": "49",
+      "text": "Questions?\n\u2022 To submit questions to the panelists, please click on the \u201cChat\u201d icon on the bottom of your \nscreen. The chat panel will appear on the right. Type in your question and click \u201cEnter\u201d.\n49"
+    }
+  ]
+}

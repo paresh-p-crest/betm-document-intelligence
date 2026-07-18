@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+
+# frontend (Next.js)
+frontend/node_modules/
+frontend/.next/
+
+# local tool config (machine-specific, not project source)
+.claude/settings.local.json

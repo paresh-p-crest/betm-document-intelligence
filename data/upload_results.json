@@ -1,0 +1,37 @@
+[
+  {
+    "filename": "PECO DSP VI March 2026 Webcast_2-4-2026.pdf",
+    "source_url": "https://www.pecoprocurement.com/assets/files/PECO DSP VI March 2026 Webcast_2-4-2026.pdf",
+    "s3_bucket": "betm-docs-prs",
+    "s3_key": "raw/PECO DSP VI March 2026 Webcast_2-4-2026.pdf",
+    "status": "already_uploaded"
+  },
+  {
+    "filename": "5 DSP VI RFP Rules Appendix 5 - CFO Attestation_MAR 2026.docx",
+    "source_url": "https://www.pecoprocurement.com/assets/files/5 DSP VI RFP Rules Appendix 5 - CFO Attestation_MAR 2026.docx",
+    "s3_bucket": "betm-docs-prs",
+    "s3_key": "raw/5 DSP VI RFP Rules Appendix 5 - CFO Attestation_MAR 2026.docx",
+    "status": "already_uploaded"
+  },
+  {
+    "filename": "P1 Inserts_New10.zip",
+    "source_url": "https://www.pecoprocurement.com/assets/files/P1 Inserts_New10.zip",
+    "s3_bucket": "betm-docs-prs",
+    "s3_key": "raw/P1 Inserts_New10.zip",
+    "status": "already_uploaded"
+  },
+  {
+    "filename": "0 DSP VI RFP Rules_MAR 2026.pdf",
+    "source_url": "https://www.pecoprocurement.com/assets/files/0 DSP VI RFP Rules_MAR 2026.pdf",
+    "s3_bucket": "betm-docs-prs",
+    "s3_key": "raw/0 DSP VI RFP Rules_MAR 2026.pdf",
+    "status": "already_uploaded"
+  },
+  {
+    "filename": "0 DSP VI RFP Rules Appendix 0 - Addendum to the RFP Rules_MAR 2026_01-12-2026 (posted).pdf",
+    "source_url": "https://www.pecoprocurement.com/assets/files/0 DSP VI RFP Rules Appendix 0 - Addendum to the RFP Rules_MAR 2026_01-12-2026 (posted).pdf",
+    "s3_bucket": "betm-docs-prs",
+    "s3_key": "raw/0 DSP VI RFP Rules Appendix 0 - Addendum to the RFP Rules_MAR 2026_01-12-2026 (posted).pdf",
+    "status": "already_uploaded"
+  }
+]

@@ -1,0 +1,216 @@
+{
+  "document_id": "doc_00063",
+  "filename": "P2 Inserts_New8.zip/P2 Inserts_New/Additional Inserts/P2-3 Guaranty Insert.docx",
+  "units": [
+    {
+      "unit_type": "paragraph",
+      "unit_value": "2",
+      "text": "Name of RFP Bidder"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "4",
+      "text": "GUARANTY INSERT (#P2-3)"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "5",
+      "text": "(Second Item in Section 3 of the Part 2 Form)"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "7",
+      "text": "Please note!  RFP Bidders relying on the financial standing of an RFP Guarantor must submit one (but ONLY one) of Insert #P2-3 or Insert #P2-4."
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "9",
+      "text": "Governing Laws under which the RFP Guarantor is Organized"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "11",
+      "text": "Whether the RFP Guarantor is a Corporation, Partnership, etc."
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "13",
+      "text": "Jurisdiction under whose laws the RFP Guarantor is existing and organized."
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "15",
+      "text": "Name of relevant and binding corporate organizational document, such as Declaration of Trust, Limited Liability Company Agreement, Articles of Incorporation and by-laws"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "17",
+      "text": "Governing Laws under which the RFP Bidder is Organized"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "19",
+      "text": "Whether the RFP Bidder is a Corporation, Partnership, etc."
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "21",
+      "text": "Jurisdiction under whose laws the RFP Bidder is existing and organized."
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "23",
+      "text": "Contact Information"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "25",
+      "text": "Please provide the name and contact information for the person to whom notices and other communications will be sent under the guaranty:"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "26",
+      "text": "First Name \tLast Name"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "27",
+      "text": "Title"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "28",
+      "text": "Company"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "30",
+      "text": "Street Address"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "31",
+      "text": "City                                                                             State                              Zip Code"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "32",
+      "text": "Phone Number                                                           Fax"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "33",
+      "text": "Please provide the name and title of the person who will be signing the guaranty:"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "34",
+      "text": "First Name                                                                     Last Name"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "35",
+      "text": "Title"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "37",
+      "text": "Elections of Optional Modifications to the Guaranty"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "38",
+      "text": "Optional changes that the RFP Bidder may adopt for the Form of Guaranty are provided in a document entitled \u201cOptional Modifications to the Guaranty\u201d available on the website.  Please indicate the changes that you are electing in the table below."
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "41",
+      "text": "(*a*) Optional change #7 is available only to an RFP Bidder that has an outstanding guaranty with PECO."
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "42",
+      "text": "Please provide the following additional information if you elect optional change #7:"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "43",
+      "text": "Date of Existing Guaranty                    Amount of Existing Guaranty"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "46",
+      "text": "(*b*)  The Representative of the RFP Bidder or the Officer of the RFP Bidder must make the following representation if you elect optional change #20:"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "47",
+      "text": "I, \u2002\u2002\u2002\u2002\u2002 (the Officer of the RFP Bidder or the Representative of the RFP Bidder),  certify that the RFP Guarantor, on whose financial standing the RFP Bidder will be relying, is not a trust."
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "49",
+      "text": "_____________"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "50",
+      "text": "Signature\tDate"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "53",
+      "text": "(*c*) Please provide the name and title of the additional person who will be signing the guaranty if you elect optional change #21:"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "55",
+      "text": "First Name                                                                     Last Name"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "56",
+      "text": "Title"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "58",
+      "text": "(*d*) Please provide the following additional information if you elect optional change #22:"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "59",
+      "text": "Name of Additional Guarantor"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "60",
+      "text": "Whether the Additional Guarantor is a Corporation, Partnership, etc."
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "61",
+      "text": "Jurisdiction under whose laws the Additional Guarantor is existing and organized."
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "63",
+      "text": "(*e*) Please provide the following additional information if you elect optional change #23:"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "64",
+      "text": "Name of Additional Guarantor"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "65",
+      "text": "Whether the Additional Guarantor is a Corporation, Partnership, etc."
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "66",
+      "text": "Jurisdiction under whose laws the Additional Guarantor is existing and organized."
+    }
+  ]
+}

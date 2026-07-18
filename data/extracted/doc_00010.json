@@ -1,0 +1,31 @@
+{
+  "document_id": "doc_00010",
+  "filename": "5 DSP VI RFP Rules Appendix 5 - CFO Attestation_MAR 2026.docx",
+  "units": [
+    {
+      "unit_type": "paragraph",
+      "unit_value": "1",
+      "text": "Appendix 5 - Requirements for Chief Financial Officer Attestation"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "4",
+      "text": "The attestation by the Chief Financial Officer, (or similar position), if required by Article IV, must fulfill the following requirements:"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "5",
+      "text": "the attestation is an affidavit attached to the financial information provided by the entity;"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "6",
+      "text": "the attestation identifies the person making the affidavit as the Chief Financial Officer (or similar position);"
+    },
+    {
+      "unit_type": "paragraph",
+      "unit_value": "7",
+      "text": "the Chief Financial Officer (or similar position) attests that \"the information contained in the financial statements fairly presents in all material respects the financial condition and results of the operations of ________________[name of entity]\"."
+    }
+  ]
+}
